@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; }
+body { max-width: 46rem; padding: 1.5rem; margin: 2rem auto; }
+h1 { margin: 0 0 1rem; line-height: 1.2; }
+h2 { margin-top: 2rem; }
+hr { opacity: .25; margin-block: 2.4rem; }
+a { color: #8054e4; text-underline-offset: .14em; }
+@media (prefers-color-scheme: dark) { a { color: #ba9cf8; } }
