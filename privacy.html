@@ -32,6 +32,7 @@
 <body>
 <h1 id="picflock-privacy-policy">PicFlock Privacy Policy</h1>
 <p>PicFlock edits photos on iPhone and iPad.</p>
+<p><a href="#truedepth-and-face-data">TrueDepth and face data</a> · <a href="#truedepth-zh-hans" lang="zh-Hans">TrueDepth 与人脸数据</a> · <a href="#truedepth-zh-hant" lang="zh-Hant">TrueDepth 與臉部資料</a></p>
 <h2 id="photos-edits-and-exports">Photos, edits, and exports</h2>
 <p>You choose the photos and LUT files that PicFlock can open through
 Apple’s system pickers. PicFlock stores a local project copy and its
@@ -41,6 +42,11 @@ does not upload these photos or project edits to a PicFlock server.</p>
 <p>When you use the system share sheet, the exported file is passed to
 the app or service you choose. That recipient’s privacy practices apply
 to the copy it receives.</p>
+<h2 id="truedepth-and-face-data">TrueDepth and face data</h2>
+<p>AR makeup uses the front camera after you open the feature and allow camera access. On supported devices, Apple’s ARKit face tracking provides camera frames, face-tracking status and session identifiers, face position and rotation, a 3D face mesh, and a smile expression value. PicFlock uses these inputs only to place the live makeup effect on the cheeks and adjust its color as you smile. PicFlock does not read raw TrueDepth depth maps or use the tracking data to identify or authenticate people, build identifying profiles, train models, advertise, or track people.</p>
+<p>PicFlock processes the live tracking data on your device and keeps it only in memory while AR makeup runs. The app discards it when tracking expires or the AR session stops or is interrupted. PicFlock does not save the face mesh, landmarks derived from it, pose, expression values, or tracking identifiers to files, logs, project records, or backups. PicFlock does not upload, sell, disclose, or share this tracking data with the developer or any third party.</p>
+<p>If you choose to take an AR photo or record an AR video, PicFlock saves the rendered image or silent video in the app’s local project storage. The saved media can show your face and the applied effect. It contains the rendered pixels and no separate AR face-tracking data. Video uses a temporary local file during recording and import. The app removes the temporary file after import or when an unfinished recording is canceled. The project copy stays on your device until removed. To remove an AR photo, press and hold its thumbnail in the filmstrip and choose Remove from Project. Deleting PicFlock in iOS Settings removes the app’s local data, including saved AR videos. Copies you export, share, or back up are managed at their destination. The app or service you choose receives the file when you explicitly share it.</p>
+<p>Ordinary photo and video editing uses on-device face analysis of the media you select, independently of live AR face tracking. When needed to reopen an edit, PicFlock saves face guides and adjustment settings with the local project. Removing the photo from the project removes its project edit records. A project package you explicitly export for sharing may contain its media and edit records. PicFlock does not send this data to its own servers or to third parties on its own.</p>
 <h2 id="managing-your-files">Managing your files</h2>
 <p>PicFlock does not require an account and does not include
 advertising, analytics SDKs, or cross-app tracking. Touch and hold a
@@ -48,7 +54,7 @@ photo in the filmstrip to remove its project copy and edits. Originals
 in Apple Photos are managed in Photos. Manage exported copies,
 previously shared files, and device backups in the places where those
 copies are stored.</p>
-<p>Effective December 5, 2026. For privacy questions, contact the
+<p>Effective December 5, 2026. Updated December 22, 2026. For privacy questions, contact the
 publisher through <a
 href="https://wanwanyahoo.github.io/picflock-support/">PicFlock
 Support</a>.</p>
@@ -150,6 +156,13 @@ PicFlock는 광고, 추적 또는 분석 SDK를 사용하지 않으며 사진을
 <p>PicFlock 无需注册账号。你可以选择要使用的照片和 LUT
 文件。编辑、识别、修复和导出都在设备上完成。PicFlock
 不使用广告、跟踪或分析 SDK，也不会将照片上传到 PicFlock 服务器。</p>
+<section lang="zh-hans" aria-labelledby="truedepth-zh-hans">
+<h3 id="truedepth-zh-hans">TrueDepth 与人脸数据</h3>
+<p>只有打开「AR 妆容」并允许相机权限后，应用才会使用前置相机。在支持的设备上，Apple ARKit 提供相机画面、追踪状态和会话标识、脸部位置和转动、三维面部网格以及微笑程度。应用仅用这些数据把妆效贴合到脸颊，并随微笑调整颜色。应用不读取原始 TrueDepth 深度图，也不将追踪数据用于身份识别、验证、用户画像、训练、广告或跟踪。</p>
+<p>实时人脸追踪数据仅在设备内存中处理。追踪失效、结束或中断时，应用会清除当前会话的追踪数据。应用不会把网格、由网格得到的定位点、姿态、表情值或追踪标识写入文件、日志、项目或备份，也不会上传、出售或向开发者或第三方披露、共享这些数据。</p>
+<p>你主动拍照或录制时，应用会在本地项目保存渲染后的照片或无声视频。媒体可包含脸部画面和妆效，不包含单独的 AR 追踪数据。视频使用本地临时文件，导入完成或取消未完成的录制后会清理临时文件。长按胶卷中的 AR 照片可将其移出项目。在 iOS 设置中删除应用会移除其本地数据，包括保存的 AR 视频。导出、共享及备份的副本可在其所在位置管理。主动分享时，由你选择的应用或服务接收文件。</p>
+<p>普通照片和视频编辑在设备上分析你选择的素材，无需实时 AR 追踪。保存编辑时，项目可保留人脸引导和调整参数，以便重新打开。将照片移出项目会删除对应的项目编辑记录。你主动导出的项目包可能包含媒体和编辑记录。应用不会自行将数据传给开发者或第三方。</p>
+</section>
 <hr />
 <p><a id="zh-hant"></a></p>
 <h2 id="隱私權政策">隱私權政策</h2>
@@ -158,6 +171,13 @@ PicFlock는 광고, 추적 또는 분석 SDK를 사용하지 않으며 사진을
 <p>PicFlock 無需註冊賬號。你可以選擇要使用的照片和 LUT
 檔案。編輯、識別、修復和輸出都在裝置上完成。PicFlock
 不使用廣告、跟蹤或分析 SDK，也不會將照片上傳到 PicFlock 伺服器。</p>
+<section lang="zh-hant" aria-labelledby="truedepth-zh-hant">
+<h3 id="truedepth-zh-hant">TrueDepth 與臉部資料</h3>
+<p>只有開啟「AR 妝容」並允許相機權限後，App 才會使用前置相機。在支援的裝置上，Apple ARKit 提供相機畫面、追蹤狀態及工作階段識別碼、臉部位置和轉動、三維臉部網格及微笑程度。App 僅以這些資料把妝效貼合臉頰，並依微笑調整顏色。App 不讀取原始 TrueDepth 深度圖，也不將追蹤資料用於身分辨識、驗證、建立個人檔案、訓練、廣告或追蹤。</p>
+<p>即時臉部追蹤資料僅在裝置記憶體中處理。追蹤失效、結束或中斷時，App 會清除目前工作階段的追蹤資料。App 不會將網格、由網格取得的定位點、姿態、表情值或追蹤識別碼寫入檔案、日誌、專案或備份，也不會上傳、出售或向開發者或第三方披露、分享這些資料。</p>
+<p>當你主動拍照或錄影時，App 會將呈現妝效的照片或無聲影片儲存在本機專案。媒體可包含臉部畫面和妝效，不包含獨立的 AR 追蹤資料。影片會使用本機暫存檔，匯入完成或取消尚未完成的錄製後會清理暫存檔。長按底片中的 AR 照片可將它移出專案。在 iOS 設定中刪除 App 會移除本機資料，包括已儲存的 AR 影片。匯出、分享及備份的副本可在其所在位置管理。主動分享時，檔案交由你選擇的 App 或服務接收。</p>
+<p>一般照片及影片編輯在裝置上分析你選擇的媒體，無需即時 AR 追蹤。專案可保留臉部定位資訊和調整設定，以便重新開啟。移出照片會刪除對應的專案編輯記錄。你主動匯出的專案套件可能包含媒體及編輯記錄。App 不會自行將資料傳給開發者或第三方。</p>
+</section>
 <hr />
 <div id="ar" lang="ar" dir="rtl">
 <h2>
